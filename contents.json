@@ -1,0 +1,3185 @@
+{
+    "android_play_store_link": "",
+    "ios_app_store_link": "",
+    "sticker_packs": [
+        {
+            "identifier": "amoji",
+            "name": "Amoji",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "17.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "21.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "22.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "23.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "24.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "25.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "26.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "27.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "28.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "29.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "30.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "31.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "32.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "33.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "34.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "35.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "36.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "37.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "38.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "39.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "40.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "41.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "42.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "43.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "44.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "45.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "46.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "rate_1.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "rate_2.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "rate_3.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "rate_4.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "rate_5.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "chicken",
+            "name": "Chicken",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "17.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "21.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "22.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "23.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "24.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "25.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "child",
+            "name": "Child",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "17.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "21.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "22.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "23.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "24.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "25.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "26.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "27.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "28.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "christmas",
+            "name": "Christmas",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "17.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "21.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "22.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "23.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "24.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "25.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "26.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "cute",
+            "name": "Cute",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "17.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "emoj",
+            "name": "Emoj",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "17.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "21.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "22.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "23.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "24.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "25.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "26.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "27.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "28.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "29.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "30.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "emoji",
+            "name": "Emoji",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "17.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "fruit",
+            "name": "Fruit",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "21.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "22.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "23.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "24.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "25.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "26.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "27.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "heart",
+            "name": "Heart",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "17.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "21.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "22.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "23.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "24.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "loveday",
+            "name": "Loveday",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "17.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "21.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "22.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "23.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "24.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "25.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "26.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "27.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "28.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "29.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "plant",
+            "name": "Plant",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "stickers",
+            "name": "Stickers",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "17.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "21.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "22.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "23.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "24.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "25.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "26.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "27.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "28.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "29.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "30.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "31.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "32.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "sweet",
+            "name": "Sweet",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "17.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "textcolor",
+            "name": "Textcolor",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "17.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "21.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "22.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "23.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "24.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "25.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "26.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "27.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "28.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "29.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "30.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "textneon",
+            "name": "Textneon",
+            "publisher": "Warmau",
+            "tray_image_file": "",
+            "publisher_email": "",
+            "publisher_website": "",
+            "privacy_policy_website": "",
+            "license_agreement_website": "",
+            "image_data_version": "1",
+            "avoid_cache": false,
+            "animated_sticker_pack": false,
+            "stickers": [
+                {
+                    "image_file": "01.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "02.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "03.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "04.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "05.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "06.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "07.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "08.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "09.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "10.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "11.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "12.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "13.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "14.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "15.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "16.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "17.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "18.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "19.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "20.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "21.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "22.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "23.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "24.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "25.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "26.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "27.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "28.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "29.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "30.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "31.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "32.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "33.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "34.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "35.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "36.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "37.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "38.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "39.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "40.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "41.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "42.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "43.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "44.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                },
+                {
+                    "image_file": "45.webp",
+                    "emojis": [
+                        "❤",
+                        "😍"
+                    ]
+                }
+            ]
+        }
+    ]
+}
